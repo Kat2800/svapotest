@@ -1,0 +1,9 @@
+
+{
+  "name": "svapotest",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd server && gunicorn -w 1 --threads 4 -b 0.0.0.0:$PORT ordini_server:app"
+  }
+}
